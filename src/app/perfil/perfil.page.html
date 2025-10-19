@@ -1,0 +1,38 @@
+<ion-header>
+    <ion-title>Perfil</ion-title>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-card>
+    <ion-card-header>
+      <ion-avatar class="center-avatar">
+        <img src="https://ionicframework.com/docs/img/demos/avatar.svg" alt="Usuario" />
+      </ion-avatar>
+      <ion-card-title class="ion-text-center">Joel Benavides</ion-card-title>
+      <ion-card-subtitle class="ion-text-center">joel@gmail.com</ion-card-subtitle>
+    </ion-card-header>
+  </ion-card>
+
+  <ion-list>
+    <ion-item>
+      <ion-label position="floating">Nombre</ion-label>
+      <ion-input placeholder="Ingresa tu nombre"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Teléfono</ion-label>
+      <ion-input type="tel" placeholder="Ingresa tu número"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Correo electrónico</ion-label>
+      <ion-input type="email" placeholder="Ingresa tu correo"></ion-input>
+    </ion-item>
+  </ion-list>
+
+  <div class="button-container">
+    <ion-button expand="block" color="success">
+      Guardar cambios
+    </ion-button>
+  </div>
+</ion-content>
